@@ -1,0 +1,5 @@
+{
+  "total": 12,
+  "passing": 12,
+  "spec_files": ["tests/dashboard.spec.ts", "tests/reminder.spec.ts", "tests/settings.spec.ts"]
+}
