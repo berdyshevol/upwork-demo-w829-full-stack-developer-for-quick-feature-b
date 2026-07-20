@@ -1,5 +1,10 @@
 # RentBoard — Property & Rent Tracking Dashboard (Demo)
 
+## Live demo
+
+https://upwork-demo-w829-full-stack-develop.vercel.app
+
+
 A role-aware tenant/unit dashboard for property managers: portfolio summary cards, a filterable
 units table, a tenant detail panel with lease terms and payment history, an Admin-only CSV export,
 and an AI-drafted rent reminder flow with a bring-your-own-key (BYOK) setup.
